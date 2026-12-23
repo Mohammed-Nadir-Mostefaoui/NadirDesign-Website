@@ -1,0 +1,60 @@
+.DS_Store
+Thumbs.db
+
+# Local tooling leftovers (safe to delete from Finder)
+node_modules/
+package.json
+package-lock.json
+
+# Visual-pass leftovers — originals/temps (safe to delete from Finder).
+# The curated iksir-*.png files ARE committed; these raw ones are not.
+/_tmp_*.png
+assets/images/iksir/Screenshot*.png
+assets/images/iksir/Button.png
+assets/images/iksir/Input.png
+assets/images/iksir/Card.png
+assets/images/iksir/Modal.png
+assets/images/iksir/Colors.png
+assets/images/iksir/Thumbnail.png
+assets/images/iksir/Task Card.png
+assets/images/iksir/Bottom Sheet.png
+assets/images/iksir/Bottom Tab Navigation.png
+assets/images/iksir/✏️ Iksir — Typography.png
+assets/images/iksir/iksir-charts-2.png
+assets/images/iksir/iksir-intro.png
+assets/images/iksir/iksir-hero-art.backup.png
+assets/images/iksir/IksirDesignSystemThumbnail.png
+
+# Internal working files — keep local, do NOT publish on the public site
+positioning-copy.md
+*.docx
+*.dotx
+*.md
+*.pptx
+*.xlsx
+
+# PDFs are blocked by default. The CV is the ONE public exception below.
+# Anything else exported to PDF (strategy docs, client reports) stays local.
+*.pdf
+!assets/Nadir Mostefaoui - Product Designer - CV.pdf
+
+# Client materials — under NDA, never publish
+Iksir design System/
+Iksir Charte graphique (25_02_2026)/
+
+# Everything private lives here. Nothing in this folder ever reaches the website.
+# Put strategy docs, pricing, proposals and client files in _internal/.
+_internal/
+
+# Stray sandbox test files
+_wtest
+assets/_wtest
+Behance - Iksir Case Study/
+Behance - Task Master Case Study/
+Behance - B2B Sales ERP Case Study/
+Behance - _toolkit/
+
+# Acquisition material: photos of real people. Belongs to the outreach work,
+# not the website. Kept in _internal/, and blocked here too in case the
+# folder is ever recreated at the repo root by mistake.
+Algeria contact photos/
