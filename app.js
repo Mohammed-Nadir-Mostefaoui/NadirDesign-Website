@@ -76,22 +76,42 @@ if (menu) {
 /* The long way round */
 const rail = $('.rail');
 if (rail) {
-  const slides = $$('.slide', rail), tabs = $$('.tabs button'), [prev, next] = $$('.round'), count = $('.ctrl span');
+  const slides = $$('.slide', rail), tabs = $$('.tabs button'), legs = $$('.leg'), [prev, next] = $$('.round'), count = $('.ctrl span');
   let at = 0, goal = null;
   const x = (i) => slides[i].offsetLeft - slides[0].offsetLeft;
+  const stop = (i) => Math.min(Math.abs(x(i)), rail.scrollWidth - rail.clientWidth);
   const show = (i) => {
     at = i; count.textContent = T.of.replace('{i}', i + 1).replace('{n}', slides.length); prev.disabled = !i; next.disabled = i === slides.length - 1;
     tabs.forEach((t, k) => (k === i ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current')));
+    legs.forEach((t, k) => (k === i - 1 ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current')));
   };
   const to = (i) => { i = Math.max(0, Math.min(slides.length - 1, i)); goal = i; show(i); rail.scrollTo({ left: x(i), behavior: calm ? 'auto' : 'smooth' }); };
   prev.addEventListener('click', () => to(at - 1));
   next.addEventListener('click', () => to(at + 1));
   tabs.forEach((t, i) => t.addEventListener('click', () => to(i)));
+  legs.forEach((t, i) => t.addEventListener('click', () => {
+    const top = $('.top').getBoundingClientRect().bottom, y = t.getBoundingClientRect().top;
+    if (y < top || rail.getBoundingClientRect().bottom > innerHeight) scrollBy({ top: y - top - 16, behavior: calm ? 'auto' : 'smooth' });
+    to(i + 1);
+  }));
   rail.addEventListener('keydown', (e) => { if (e.target !== rail) return; const k = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (k) { e.preventDefault(); to(at + k * rtl); } });
   let raf = 0;
-  const near = () => { raf = 0; const l = rail.scrollLeft; let b = 0; slides.forEach((s, i) => { if (Math.abs(x(i) - l) < Math.abs(x(b) - l)) b = i; }); if (goal === null) b !== at && show(b); else if (b === goal) goal = null; };
+  /* The road under the title follows the finger: p is how many stretches are behind you */
+  const ink = (l) => {
+    let i = 0, p;
+    slides.forEach((s, k) => { if (stop(k) <= l + 1) i = k; });
+    if (goal !== null && Math.abs(stop(goal) - l) < 2) p = goal;
+    else p = i === slides.length - 1 ? i : i + Math.max(0, l - stop(i)) / (stop(i + 1) - stop(i));
+    legs.forEach((t, k) => t.style.setProperty('--f', Math.max(0, Math.min(1, p - k)).toFixed(3)));
+  };
+  const near = () => {
+    raf = 0; const l = Math.abs(rail.scrollLeft); let b = 0;
+    slides.forEach((s, i) => { if (Math.abs(stop(i) - l) <= Math.abs(stop(b) - l)) b = i; });
+    ink(l);
+    if (goal === null) b !== at && show(b); else if (b === goal && Math.abs(stop(b) - l) < 2) goal = null;
+  };
   rail.addEventListener('scroll', () => (raf ||= requestAnimationFrame(near)), { passive: true });
-  rail.addEventListener('pointerdown', () => (goal = null)); rail.addEventListener('wheel', () => (goal = null), { passive: true });
+  rail.addEventListener('pointerdown', () => (goal = null)); rail.addEventListener('wheel', () => (goal = null), { passive: true }); rail.addEventListener('focusin', () => (goal = null));
   $$('[data-slide]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); $('#story').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }); to(+a.dataset.slide); }));
 
   /* A drawing plays in full once its slide has stopped moving and is really in view. It plays again on the next visit. */
