@@ -69,6 +69,7 @@ if (menu) {
   openB.addEventListener('click', () => set(true));
   $('.close', menu).addEventListener('click', () => set(false));
   menu.addEventListener('keydown', (e) => e.key === 'Escape' && set(false));
+  $$('a[href^="#"]', menu).forEach((a) => a.addEventListener('click', () => set(false)));
   matchMedia('(min-width:1001px)').addEventListener('change', (e) => e.matches && menu.classList.contains('open') && set(false));
 }
 
