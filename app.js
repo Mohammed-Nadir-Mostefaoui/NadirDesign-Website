@@ -115,32 +115,15 @@ if (rail) {
   slides.forEach((s) => si.observe(view(s)));
 }
 
-/* Contact form */
-const form = $('form');
-if (form) {
-  const rules = {
-    name: (v) => (v ? '' : T.name),
-    email: (v) => (!v ? T.email : !v.includes('@') ? T.at : /^\S+@\S+\.\S+$/.test(v) ? '' : T.bad),
-    message: (v) => (v ? '' : T.message),
-  };
-  const check = (n) => { const f = form.elements[n], m = rules[n](f.value.trim()); m ? f.setAttribute('aria-invalid', 'true') : f.removeAttribute('aria-invalid'); $('#e-' + n).textContent = m; return !m; };
-  Object.keys(rules).forEach((n) => { const f = form.elements[n]; f.addEventListener('input', () => f.hasAttribute('aria-invalid') && check(n)); f.addEventListener('blur', () => f.value && check(n)); });
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const bad = Object.keys(rules).filter((n) => !check(n));
-    if (bad.length) return form.elements[bad[0]].focus();
-    const v = Object.fromEntries(new FormData(form)), note = $('#e-form'), b = $('button', form);
-    if (!form.dataset.endpoint) {
-      location.href = `mailto:${form.dataset.mail}?subject=${encodeURIComponent(T.subject.replace('{name}', v.name))}&body=${encodeURIComponent(v.message + '\n\n' + v.name + '\n' + v.email)}`;
-      note.textContent = T.app.replace('{mail}', form.dataset.mail);
-      return;
-    }
-    b.disabled = true;
-    try {
-      const r = await fetch(form.dataset.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(v) });
-      if (!r.ok) throw 0;
-      const t = $('#sent').content.cloneNode(true); form.replaceWith(t); $('.sent').focus({ preventScroll: true });
-    } catch { note.textContent = T.failed.replace('{mail}', form.dataset.mail); b.disabled = false; }
+/* Copy the email address */
+$$('.copy').forEach((b) => {
+  let back;
+  b.addEventListener('click', async () => {
+    let ok = true;
+    try { await navigator.clipboard.writeText(b.dataset.copy); } catch { ok = false; }
+    b.textContent = $('#said').textContent = ok ? T.copied : T.copyFail;
+    clearTimeout(back);
+    back = setTimeout(() => { b.textContent = T.copy; $('#said').textContent = ''; }, 2400);
   });
-}
+});
 })();
