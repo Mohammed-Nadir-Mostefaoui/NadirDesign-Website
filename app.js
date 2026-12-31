@@ -147,4 +147,24 @@ $$('.copy').forEach((b) => {
     back = setTimeout(() => { b.textContent = T.copy; $('#said').textContent = ''; }, 2400);
   });
 });
+
+if (location.hostname === 'nadirdesign.com' && !navigator.webdriver) {
+  const q = new URLSearchParams(location.search), nav = performance.getEntriesByType('navigation')[0] || {}, own = d.referrer.startsWith(location.origin);
+  let link = '', out;
+  try { if (q.has('count')) q.get('count') === 'no' ? (localStorage.count = 'no') : delete localStorage.count; out = localStorage.count; if (q.get('for')) sessionStorage.for = q.get('for'); link = sessionStorage.for || ''; } catch {}
+  if (q.has('for') || q.has('count')) history.replaceState(null, '', location.pathname + location.hash);
+  const send = (k, o) => out || navigator.sendBeacon('https://dashboard.nadirdesign.com/c', JSON.stringify({ k, p: location.pathname, l: root.lang, a: link, n: id, lost: +!!$('.lost'), ...o }));
+  const id = Math.random().toString(36).slice(2, 12), parts = $$('main section'), timers = new Map();
+  let far = 0, secs = 0, from = 0, told = '';
+  const begin = () => {
+    from = d.hidden ? 0 : performance.now();
+    setTimeout(() => { const f = performance.getEntriesByName('first-contentful-paint')[0]; send('v', { r: own ? '' : d.referrer.split('/')[2] || '', f: +(!own && !/reload|back/.test(nav.type)), h: root.dataset.theme, m: Math.round(f ? Math.max(0, f.startTime - (nav.activationStart || 0)) : 0), t: +(navigator.maxTouchPoints > 1) }); }, 1200);
+    const see = new IntersectionObserver((es) => es.forEach((e) => { const i = parts.indexOf(e.target); clearTimeout(timers.get(i)); if (e.isIntersecting) timers.set(i, setTimeout(() => { far = Math.max(far, i); }, 1000)); }), { rootMargin: '0px 0px -35% 0px' });
+    parts.forEach((e) => see.observe(e));
+  };
+  const leave = () => { if (from) secs += (performance.now() - from) / 1000; from = 0; const now = far + ' ' + Math.round(secs); if (secs >= 1 && now !== told) { told = now; send('r', { v: far, s: Math.round(secs) }); } };
+  d.addEventListener('visibilitychange', () => (d.hidden ? leave() : (from = performance.now()))); addEventListener('pagehide', leave);
+  d.addEventListener('click', (e) => { const a = e.target.closest('a,.copy'), u = a?.href || '', v = a && (a.matches('.copy') ? 'copy' : /\.pdf$/.test(u) ? 'cv' : /^mailto/.test(u) ? 'email' : (/wa\.me|linkedin|instagram/.exec(u) || [''])[0].replace('wa.me', 'whatsapp')); if (v) send('c', { v }); }, true);
+  d.prerendering ? d.addEventListener('prerenderingchange', begin, { once: true }) : begin();
+}
 })();
