@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Souma recipes</title>
-<meta name="description" content="What every dish costs where you live. 64 recipes from Algeria and the world, with ingredient prices.">
-<meta property="og:title" content="Souma recipes"><meta property="og:description" content="What every dish costs where you live. 64 recipes from Algeria and the world, with ingredient prices."><meta property="og:url" content="https://souma.nadirdesign.com/"><meta property="og:type" content="website">
-<meta property="og:image" content="https://souma.nadirdesign.com/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Souma. Know what dinner costs before you cook.">
+<title>سومة: وصفات بأثمانها</title>
+<meta name="description" content="اعرف ثمن كل طبق حيث تعيش: 64 وصفة من الجزائر والعالم، مع أثمان مكوّناتها.">
+<meta property="og:title" content="سومة: وصفات بأثمانها"><meta property="og:locale" content="ar_DZ><meta property="og:description" content="اعرف ثمن كل طبق حيث تعيش: 64 وصفة من الجزائر والعالم، مع أثمان مكوّناتها."><meta property="og:url" content="https://souma.nadirdesign.com/"><meta property="og:type" content="website">
+<meta property="og:image" content="https://souma.nadirdesign.com/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="سومة. اعرف ثمن العشاء قبل أن تطبخه.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://souma.nadirdesign.com/cover.jpg">
 <link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -38,7 +38,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stro
 #home::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 46% at 50% 36%,rgba(255,255,255,.34),transparent);pointer-events:none}
 #home header{display:flex;align-items:center;justify-content:space-between;padding:0 max(18px,4vw);position:relative;z-index:3}
 .logo{display:flex;align-items:center;gap:9px;font-size:23px;font-weight:700;letter-spacing:-.018em}.logo img{width:34px;height:34px;border-radius:9.5px;box-shadow:0 2px 8px rgba(37,11,45,.28)}
-.ppl{padding:0 2px 0 11px;font-size:16px}.ppl>svg{width:21px;height:21px;margin-right:-4px}#home .ppl button{width:38px}.hd2{display:flex;gap:8px;align-items:center}.q{width:44px;height:44px;display:grid;place-items:center;font-weight:600;font-size:18px}
+.ppl{padding-block:0;padding-inline:11px 2px;font-size:16px}.ppl>svg{width:21px;height:21px;margin-inline-end:-4px}#home .ppl button{width:38px}.hd2{display:flex;gap:8px;align-items:center}.q{width:44px;height:44px;display:grid;place-items:center;font-weight:600;font-size:18px}
 #reel{flex:1;min-height:0;container-type:size;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;position:relative;--w:min(82cqw,85cqh)}
 #reel::-webkit-scrollbar{display:none}#reel.drag{scroll-snap-type:none}
 #reel::before,#reel::after{content:"";flex:0 0 calc((100cqw - var(--w))/2)}
@@ -51,7 +51,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stro
 #rail{margin:16px auto 0;width:min(560px,calc(100% - 36px));position:relative;height:60px;z-index:3;touch-action:none}
 #rail .ends{position:absolute;inset:auto 4px -16px;display:flex;justify-content:space-between;font-size:13px;opacity:.95}#rail .ends button{font-size:13px;min-height:44px;margin:-13px 0;padding:0 8px;text-decoration:underline dotted;text-underline-offset:3px}
 #track{position:absolute;left:0;right:0;top:23px;height:14px;border-radius:9px;background:color-mix(in srgb,var(--t) 20%,transparent);box-shadow:inset 0 1px 3px rgba(0,0,0,.18)}
-#track i{position:absolute;top:5px;width:4px;height:4px;border-radius:50%;background:var(--t);opacity:.55;margin-left:-2px}
+#track i{position:absolute;top:5px;width:4px;height:4px;border-radius:50%;background:var(--t);opacity:.55;margin-inline-start:-2px}
 #thumb{position:absolute;top:5px;height:50px;min-width:118px;padding:0 18px;display:grid;place-items:center;font-weight:700;font-size:19px;letter-spacing:-.010em;transform:translateX(-50%);white-space:nowrap}
 #rail.on #thumb{transform:translateX(-50%) scale(1.1)}#thumb{transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
 #range{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:grab}#rail:focus-within #thumb{outline:3px solid var(--t);outline-offset:3px}
@@ -75,15 +75,15 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stro
 </style>
 <style>
 [dir=rtl] *{letter-spacing:0!important}
-[dir=rtl] #reel,[dir=rtl] #rail{direction:ltr}[dir=rtl] .ends>*,[dir=rtl] #thumb,[dir=rtl] .nudge,[dir=rtl] #say{direction:rtl}
-[dir=rtl] #blob{left:auto;right:5px}[dir=rtl] [data-do=back] svg,[dir=rtl] [data-do=tb] svg,[dir=rtl] #cb svg{transform:scaleX(-1)}[dir=rtl] .shelf>div svg{transform:rotate(90deg)}
+[dir=rtl] .ends>*,[dir=rtl] #thumb,[dir=rtl] .nudge,[dir=rtl] #say{direction:rtl}
+[dir=rtl] #blob{left:auto;right:5px}[dir=rtl] #thumb{transform:translateX(50%)}[dir=rtl] #rail.on #thumb{transform:translateX(50%) scale(1.1)}[dir=rtl] #tour .hero img{animation-name:rollr}@keyframes rollr{from{transform:translateX(90vw) rotate(260deg)}}[dir=rtl] [data-do=back] svg,[dir=rtl] [data-do=tb] svg,[dir=rtl] #cb svg{transform:scaleX(-1)}[dir=rtl] .shelf>div svg{transform:rotate(90deg)}
 [dir=rtl] #body h1,[dir=rtl] #tour h1,[dir=rtl] #say h1{line-height:1.35}
 @media(min-width:900px){[dir=rtl] body.ds #bar{left:25%}}
 #home .lg,#tour .hd .lg{font-weight:700;font-size:15px}
 </style>
 <script>
-const LANG=(()=>{let l=new URLSearchParams(location.search).get('lang');try{l||=JSON.parse(localStorage.getItem('souma1')).lang}catch{}return l==='ar'||l==='en'?l:/^ar/i.test(navigator.language)?'ar':'en'})();
-document.documentElement.lang=LANG;if(LANG==='ar'){document.documentElement.dir='rtl';document.title='سومة: وصفات بأثمانها'}
+const LANG=(()=>{let l=new URLSearchParams(location.search).get('lang');try{l||=JSON.parse(localStorage.getItem('souma1')).pick}catch{}return l==='en'?'en':'ar'})();
+document.documentElement.lang=LANG;document.documentElement.dir=LANG==='ar'?'rtl':'ltr';if(LANG==='en')document.title='Souma recipes'
 </script>
 <div id="boot" role="status" aria-label="Loading Souma"><div class="pot" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" stroke="#e23b22" stroke-dasharray="74 209"/><circle cx="50" cy="50" r="45" stroke="#f2b705" stroke-dasharray="74 209" stroke-dashoffset="-94"/><circle cx="50" cy="50" r="45" stroke="#4f9a2c" stroke-dasharray="74 209" stroke-dashoffset="-188"/></svg><div class="plate"></div><i style="--c:#e23b22;--i:0"></i><i style="--c:#c77f9c;--i:1"></i><i style="--c:#4f9a2c;--i:2"></i><i style="--c:#f2b705;--i:3"></i><i style="--c:#f4511e;--i:4"></i></div><b>Souma</b>
 <div class="says" aria-hidden="true"><span style="--i:0">Washing the tomatoes</span><span style="--i:1">Chopping the onions</span><span style="--i:2">Adding up the prices</span><span style="--i:3">Setting the table</span></div>
@@ -91,7 +91,7 @@ document.documentElement.lang=LANG;if(LANG==='ar'){document.documentElement.dir=
 <script>
 if(LANG==='ar'){const q=s=>document.querySelectorAll(s),w=['نغسل الطماطم','نقطّع البصل','نحسب الأثمان','نُعدّ المائدة'];q('#boot b')[0].textContent='سومة';q('#boot .says span').forEach((e,i)=>e.textContent=w[i]);q('#boot .late')[0].innerHTML='طال الانتظار، فتحقق من اتصالك بالشبكة.<br><a href="">أعد المحاولة</a>';q('#boot')[0].setAttribute('aria-label','جارٍ فتح سومة')}
 </script>
-<noscript><style>#boot{display:none}</style><p style="padding:24px">Souma needs JavaScript to work. Turn it on and reload the page.</p></noscript>
+<noscript><style>#boot{display:none}</style><p style="padding:24px">تحتاج سومة إلى JavaScript كي تعمل. فعّلها ثم أعد تحميل الصفحة.<br><span lang="en" dir="ltr">Souma needs JavaScript. Turn it on and reload.</span></p></noscript>
 <script>
 // mark pictures as they arrive, so spinners stop; retry a failed one once
 document.addEventListener('load',e=>{if(e.target.tagName==='IMG')e.target.classList.add('in')},true);
@@ -157,7 +157,7 @@ document.addEventListener('error',e=>{const t=e.target;if(t.tagName!=='IMG')retu
 #bar{position:fixed;z-index:20;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;padding:5px;width:min(372px,calc(100vw - 28px));height:66px}
 #bar button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:13px;font-weight:500;position:relative;z-index:2;border-radius:99px}#bar button[aria-current=page]{font-weight:600}
 #blob{position:absolute;z-index:0;top:5px;bottom:5px;left:5px;width:calc((100% - 10px)/4);border-radius:99px;background:rgba(37,11,45,.11);box-shadow:inset 0 1px 2px rgba(37,11,45,.1),inset 0 -1px 0 rgba(255,255,255,.6);transition:transform .45s cubic-bezier(.3,1.35,.5,1)}
-#bar em{position:absolute;top:3px;left:calc(50% + 7px);min-width:20px;height:20px;border-radius:99px;background:#3a0f45;color:#fff;font:600 13px/20px var(--font);font-style:normal;font-size:13px;line-height:20px;text-align:center;padding:0 5px}
+#bar em{position:absolute;top:3px;inset-inline-start:calc(50% + 7px);min-width:20px;height:20px;border-radius:99px;background:#3a0f45;color:#fff;font:600 13px/20px var(--font);font-style:normal;font-size:13px;line-height:20px;text-align:center;padding:0 5px}
 body:not(.hm) .glass.ad{background:linear-gradient(160deg,rgba(255,255,255,.82),rgba(255,255,255,.58) 45%,rgba(255,255,255,.72))}body.dk:not(.hm) .glass.ad{color:#fff;background:linear-gradient(160deg,rgba(64,42,74,.78),rgba(30,15,37,.66) 45%,rgba(50,30,58,.74));box-shadow:0 10px 30px rgba(0,0,0,.4)}body.dk .glass.ad::before{opacity:.5}body.dk .ad #blob{background:rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}body.dk #bar em{background:var(--zest);color:#250b2d}@media(min-width:900px){body.ds #bar{left:75%}}
 #veil{position:fixed;inset:0;z-index:40;background:rgba(37,11,45,.35);display:flex;align-items:flex-end;justify-content:center;animation:fade .2s}@keyframes fade{from{opacity:0}}
 #sheet{width:min(460px,100%);background:var(--bg);border-radius:34px 34px 0 0;padding:26px 24px calc(28px + env(safe-area-inset-bottom));animation:up .4s cubic-bezier(.2,1.1,.3,1)}@keyframes up{from{transform:translateY(60%)}}@media(min-width:600px){#veil{align-items:center}#sheet{border-radius:34px}}
@@ -779,7 +779,7 @@ redlentil:['عدس مقشور ينضج سريعًا ويلين.','العدس ا�
 const AR_HELP=[
 ['على أي أساس يُحسب سعر الطبق؟','على قدر ما تأخذه الوصفة فقط. ملعقتان من الزيت تُحسبان ملعقتين، لا العبوة كلها.'],
 ['لماذا تزيد السلة على مجموع الأطباق؟','لأن المتاجر تبيع العبوات كاملة. السلة تحسب ما ستدفعه عند الشراء، والفائض يبقى في مطبخك للمرة القادمة.'],
-['ما معنى علامة ~ أمام السعر؟','معناها أنه لا سعر منشورًا لدينا، فقدّرناه. المسه واكتب ما تدفعه حقًا.'],
+['ما معنى كلمة «نحو» أمام السعر؟','معناها أنه لا سعر منشورًا لدينا، فقدّرناه. المسه واكتب ما تدفعه حقًا.'],
 ['كيف أستثني ما في بيتي؟','المس المكوّن في أي وصفة فتظهر عليه علامة، ويسقط من تكلفة كل الأطباق حتى تلمسه ثانية.'],
 ['ما المقصود بالبديل؟','مكوّن آخر تصلح به الوصفة. فعّله فتتغير المقادير والتكلفة والخطوات تبعًا له.'],
 ['لا أعرف هذا المكوّن','انظر إلى علامة الاستفهام الصغيرة بجانبه، ففيها تعريفه وما يقوم مقامه.'],
@@ -862,12 +862,12 @@ const KEY='souma1',S=Object.assign({people:4,have:{},price:{},swap:{},saved:{},b
 if(Object.keys(S.price).some(k=>ING[k]))S.price={dz:S.price};// first version kept one flat list
 if(!LAND[S.cc])S.cc='dz';if(S.kit!=='All'&&!KIT[S.kit])S.kit='Algeria';
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
-const A=LANG==='ar',t=(en,ar)=>A?ar:en,tx=v=>A&&AR_TX[v]||v,comma=t(', ','، ');if(S.lang!==LANG){S.lang=LANG;save()}
+const A=LANG==='ar',t=(en,ar)=>A?ar:en,tx=v=>A&&AR_TX[v]||v,comma=t(', ','، ');if(new URLSearchParams(location.search).get('lang')===LANG&&S.pick!==LANG){S.pick=LANG;save()}
 // Arabic counting: one, two, 3-10, 11 and more
 const cnt=(n,[one,two,few,many])=>n===1?one:n===2?two:n%100>=3&&n%100<=10?n+' '+few:n+' '+many;
 const DISHES=n=>t(n+(n>1?' dishes':' dish'),cnt(n,['طبق واحد','طبقان','أطباق','طبقًا'])),PEOPLE=n=>t(n+(n>1?' people':' person'),cnt(n,['شخص واحد','شخصين','أشخاص','شخصًا']));
 const norm=v=>v.toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
-const switchLang=()=>{S.lang=t('ar','en');save();const u=new URL(location.href);u.searchParams.set('lang',S.lang);location.replace(u)};
+const switchLang=()=>{S.pick=t('ar','en');save();const u=new URL(location.href);u.searchParams.set('lang',S.pick);location.replace(u)};
 if(A){for(const k in ING){const g=ING[k];g.n=AR_ING[k]||g.n;if(AR_PC[k]){g.sg=AR_PC[k][0];g.pl=AR_PC[k][2]}if(AR_NOTE[k])g.x=AR_NOTE[k]}
  for(const k in DISH){const d=DISH[k],[n,ds,keep,tip,st]=AR_DISH[k];Object.assign(d,{n,d:ds,keep,tip});d.st.forEach((z,j)=>z[0]=st[j])}
  AR_AISLE.forEach((v,j)=>AISLE[j]=v);for(const k in AR_LAND)Object.assign(LAND[k],AR_LAND[k]);for(const k in AR_SRC)[SRC[k].b,SRC[k].t]=AR_SRC[k];Object.assign(GLOSS,AR_GLOSS);AR_HELP.forEach((v,j)=>HELP[j]=v)}
@@ -876,6 +876,7 @@ const mkt=i=>{const f=FEED[S.cc].p[i],g=ING[i];if(f!=null)return{p:f,s:S.cc==='d
 const price=i=>own()[i]??mkt(i).p,isEst=i=>!(i in own())&&mkt(i).s==='est';
 const rnd=n=>{const k=10**L0().dec;return Math.round(n*k)/k};
 const money=n=>{const l=L0(),t=n.toLocaleString('en-US',{minimumFractionDigits:n%1||!l.after?l.dec:l.dec,maximumFractionDigits:l.dec});return l.after||A?t+' '+l.cur:l.cur+t},DA=n=>money(rnd(n));
+const EST=t('~','نحو ');
 const unitP=n=>{const l=L0(),t=n.toLocaleString('en-US',{maximumFractionDigits:2,minimumFractionDigits:l.dec&&n%1?2:0});return l.after||A?t+' '+l.cur:l.cur+t};
 const day=(d,y)=>{const[a,b,c]=d.split('-').map(Number);return new Date(a,b-1,c).toLocaleDateString(t('en-GB','ar-EG-u-nu-latn'),{day:'numeric',month:'long',...(y?{year:'numeric'}:{})})};
 const MEAT=['chicken','fillet','lamb','beef','sardine','fish','shrimp','mussel','fishsauce','currypaste'];
@@ -905,23 +906,23 @@ function home(){
  app.innerHTML=`<section id="home"><header><div class="logo"><img src="${IMG.icon}" alt="">${t('Souma','سومة')}</div><div class="hd2"><div class="glass ppl step" id="people">${ic('person')}${stepper('people',S.people)}</div><button class="glass q press" data-do="help" aria-label="${t('Help','مساعدة')}">${t('?','؟')}</button><button class="glass q press lg" data-do="lang" aria-label="${t('التبديل إلى العربية','Switch to English')}">${t('ع','EN')}</button></div></header>
  <div id="reel" tabindex="-1">${L.map(k=>`<button data-go="dish-${k}" aria-label="${DISH[k].n}${comma}${DA(total(k))}" tabindex="-1"><img data-k="${k}" alt="" draggable="false"></button>`).join('')}</div>
  <div id="say"><h1></h1><p></p><div id="pay"><button class="glass pill press" data-do="kit" aria-label="${t('Change kitchen','غيّر المطبخ')}">${S.kit==='All'?t('All kitchens','كل المطابخ'):tx(S.kit)}${ic('down')}</button><button class="solid press" id="open">${t('See the recipe','اعرض الوصفة')}</button></div></div>
- <div id="rail"${S.tips.home?'':' class="new"'}><div id="track">${n<27&&n>1?L.map((_,i)=>`<i style="left:calc(59px + (100% - 118px)*${i/(n-1)})"></i>`).join(''):''}</div><div id="thumb" class="glass num"></div><input id="range" type="range" min="0" max="${n-1}" step="0.01" aria-label="${t('What do you want to spend?','كم تريد أن تنفق؟')}">${S.tips.home?'':`<b id="coach" class="nudge">${t('Drag to choose what you spend','اسحب لتختار ما تنفقه')}</b>`}<div class="ends"><span>${t('Costs less','أقل تكلفة')}</span><button data-go="prices">${L0().n}${comma}${day(FEED[S.cc].date)}</button><span>${t('Costs more','أكثر تكلفة')}</span></div></div></section>`;
+ <div id="rail"${S.tips.home?'':' class="new"'}><div id="track">${n<27&&n>1?L.map((_,i)=>`<i style="inset-inline-start:calc(59px + (100% - 118px)*${i/(n-1)})"></i>`).join(''):''}</div><div id="thumb" class="glass num"></div><input id="range" type="range" min="0" max="${n-1}" step="0.01" aria-label="${t('What do you want to spend?','كم تريد أن تنفق؟')}">${S.tips.home?'':`<b id="coach" class="nudge">${t('Drag to choose what you spend','اسحب لتختار ما تنفقه')}</b>`}<div class="ends"><span>${t('Costs less','أقل تكلفة')}</span><button data-go="prices">${L0().n}${comma}${day(FEED[S.cc].date)}</button><span>${t('Costs more','أكثر تكلفة')}</span></div></div></section>`;
  const reel=$('#reel'),imgs=$$('img',reel),H=$('#home'),th=$('#thumb'),rg=$('#range');let cur=-1,drag=false,raf=0,was=0;
- const stepW=()=>reel.children[0].offsetWidth||1;
- const paint=()=>{raf=0;if(!H.isConnected)return;if(Math.abs(stepW()-was)>.5)return place();const v=Math.max(0,Math.min(n-1,reel.scrollLeft/stepW())),i=Math.floor(v),f=v-i,A=DISH[L[i]],B=DISH[L[Math.min(n-1,i+1)]],m=Math.max(1,n-1);
+ const stepW=()=>reel.children[0].offsetWidth||1,flow=A?-1:1,at_=()=>reel.scrollLeft*flow,to=(x,behavior='auto')=>reel.scrollTo({left:x*flow,behavior});
+ const paint=()=>{raf=0;if(!H.isConnected)return;if(Math.abs(stepW()-was)>.5)return place();const v=Math.max(0,Math.min(n-1,at_()/stepW())),i=Math.floor(v),f=v-i,A=DISH[L[i]],B=DISH[L[Math.min(n-1,i+1)]],m=Math.max(1,n-1);
   H.style.setProperty('--g',`color-mix(in oklab,${B.g} ${(f*100).toFixed(1)}%,${A.g})`);
-  imgs.forEach((im,j)=>{const d=j-v;if(Math.abs(d)<3.6&&!im.src)im.src=IMG[im.dataset.k];im.style.transform=Math.abs(d)>2?'scale(.7)':`scale(${1-.24*Math.min(1,Math.abs(d))}) rotate(${(d*26).toFixed(1)}deg)`});
-  th.style.left=`calc(59px + (100% - 118px)*${v/m})`;if(!drag)rg.value=v;
+  imgs.forEach((im,j)=>{const d=j-v;if(Math.abs(d)<3.6&&!im.src)im.src=IMG[im.dataset.k];im.style.transform=Math.abs(d)>2?'scale(.7)':`scale(${1-.24*Math.min(1,Math.abs(d))}) rotate(${(d*26*flow).toFixed(1)}deg)`});
+  th.style.insetInlineStart=`calc(59px + (100% - 118px)*${v/m})`;if(!drag)rg.value=v;
   const r=Math.round(v);if(r!==cur){cur=r;at=L[r];const d=DISH[at];H.style.setProperty('--t',ink(d));H.style.setProperty('--g2',d.t?'#250b2d':'#fff');$('#say h1').textContent=d.n;$('#say p').textContent=d.d;th.textContent=DA(total(at));rg.setAttribute('aria-valuetext',d.n+comma+DA(total(at)))}};
  const coached=()=>{if(!S.tips.home){S.tips.home=1;save();$('#coach')?.remove();$('#rail').classList.remove('new')}};
  const ask=()=>{raf||=requestAnimationFrame(paint)};
  reel.addEventListener('scroll',ask,{passive:true});
- rg.addEventListener('input',()=>{coached();drag=true;reel.classList.add('drag');$('#rail').classList.add('on');reel.scrollLeft=rg.value*stepW();ask()});
- const settle=()=>{if(!drag)return;drag=false;$('#rail').classList.remove('on');const t=Math.round(rg.value);reel.scrollTo({left:t*stepW(),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});setTimeout(()=>{if(!drag)reel.classList.remove('drag')},450)};
+ rg.addEventListener('input',()=>{coached();drag=true;reel.classList.add('drag');$('#rail').classList.add('on');to(rg.value*stepW());ask()});
+ const settle=()=>{if(!drag)return;drag=false;$('#rail').classList.remove('on');const t=Math.round(rg.value);to(t*stepW(),matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth');setTimeout(()=>{if(!drag)reel.classList.remove('drag')},450)};
  rg.addEventListener('change',settle);rg.addEventListener('pointerup',settle);
- rg.addEventListener('keydown',e=>{const m={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[e.key];if(m){e.preventDefault();reel.scrollTo({left:Math.max(0,Math.min(n-1,cur+m))*stepW(),behavior:'smooth'})}});
+ rg.addEventListener('keydown',e=>{const m={ArrowRight:flow,ArrowUp:1,ArrowLeft:-flow,ArrowDown:-1}[e.key];if(m){e.preventDefault();to(Math.max(0,Math.min(n-1,cur+m))*stepW(),'smooth')}});
  $('#open').onclick=()=>go('dish-'+at);
- const place=()=>{was=stepW();reel.classList.add('drag');reel.scrollLeft=L.indexOf(at)*was;cur=-1;paint();requestAnimationFrame(()=>reel.classList.remove('drag'))};place();
+ const place=()=>{was=stepW();reel.classList.add('drag');to(L.indexOf(at)*was);cur=-1;paint();requestAnimationFrame(()=>reel.classList.remove('drag'))};place();
  sizer?.disconnect();sizer=new ResizeObserver(()=>{if(route==='home'&&!drag)place()});sizer.observe(reel);
  lens(th,26);lens($('#people'),18);lens($('.pill'),18);
 }
@@ -951,9 +952,9 @@ function pick(k){const{L,T}=parts(k);let x=L.find(y=>y.i===hot&&!y.own);if(hot==
  return`<i class="dot" style="--c:${ING[x.i].c}"></i>${ING[x.i].n.split(',')[0]} <em class="num">${DA(x.c)}${comma}${Math.round(x.c/T*100)}%</em>`}
 function dishLive(k){const d=DISH[k],{L,T}=parts(k);$('#ring').innerHTML=ring(k);$('#pick').innerHTML=pick(k);
  $('#cost').innerHTML=`<div><b class="num">${DA(T)}</b><small class="num">${DA(T/S.people)} ${t('per person','للشخص')}</small></div><div class="step">${stepper('people',S.people)}<span>${t(S.people>1?'people':'person',S.people>2&&S.people<11?'أشخاص':'شخص')}</span></div>`;
- $('#ings').innerHTML=L.map(({i,q,c,own})=>`<li class="row${own?' got':''}${hot===i?' hot':''}" style="--c:${ING[i].c}"><button class="have" data-have="${i}" aria-pressed="${own}" aria-label="${ING[i].n}${comma}${amount(i,q)}. ${own?t('At home','في البيت'):t('Mark as at home','حدّده موجودًا في البيت')}"><span class="ball">${ic('check')}</span><span><b>${ING[i].n}</b><small>${amount(i,q)}</small></span></button>${GLOSS[i]?`<button class="wh" data-what="${i}" aria-label="${t('What is ','ما هو ')}${ING[i].n}${t('?','؟')}"><i>${t('?','؟')}</i></button>`:''}<button class="pr num" data-price="${i}" aria-label="${t('Change the price of ','غيّر سعر ')}${ING[i].n}"><u>${isEst(i)?'~':''}${c?DA(c):t('under ','أقل من ')+money(10**-L0().dec)}</u></button></li>`).join('');
+ $('#ings').innerHTML=L.map(({i,q,c,own})=>`<li class="row${own?' got':''}${hot===i?' hot':''}" style="--c:${ING[i].c}"><button class="have" data-have="${i}" aria-pressed="${own}" aria-label="${ING[i].n}${comma}${amount(i,q)}. ${own?t('At home','في البيت'):t('Mark as at home','حدّده موجودًا في البيت')}"><span class="ball">${ic('check')}</span><span><b>${ING[i].n}</b><small>${amount(i,q)}</small></span></button>${GLOSS[i]?`<button class="wh" data-what="${i}" aria-label="${t('What is ','ما هو ')}${ING[i].n}${t('?','؟')}"><i>${t('?','؟')}</i></button>`:''}<button class="pr num" data-price="${i}" aria-label="${t('Change the price of ','غيّر سعر ')}${ING[i].n}"><u>${isEst(i)&&c?EST:''}${c?DA(c):t('under ','أقل من ')+money(10**-L0().dec)}</u></button></li>`).join('');
  $('#swaps').innerHTML=d.sw.length?`<h2>${t('Swaps','البدائل')}</h2><p class="hint">${t('Switch one on and the whole recipe follows.','فعّل بديلًا فتتغير الوصفة كلها تبعًا له.')}</p>`+d.sw.map((w,j)=>{const cur=S.swap[k]||{},on=!!cur[j],base={...cur};d.sw.forEach((z,y)=>{if(z[0]===w[0])base[y]=false});const diff=total(k,S.people,true,base)-total(k,S.people,true,{...base,[j]:true});return`<button class="swap" role="switch" aria-checked="${on}" data-swap="${j}"><span><b>${ING[w[1]].n} ${t('instead of','بدلًا من')} ${ING[w[0]].n.toLowerCase()}</b><small class="num${diff>0?' sv':''}">${diff>0?(on?t('Saving ','توفّر '):t('Saves ','يوفّر '))+DA(diff):diff<0?t('Adds ','يزيد ')+DA(-diff):t('Same price','بالسعر نفسه')}</small></span><span class="tog"></span></button>`}).join(''):'';
- $('#esth').textContent=L.some(x=>isEst(x.i))?t(' A ~ means the price is an estimate.',' علامة ~ تعني أن السعر تقديري.'):'';
+ $('#esth').textContent=L.some(x=>isEst(x.i))?t(' A ~ means the price is an estimate.',' كلمة «نحو» تعني أن السعر تقديري.'):'';
  const inb=S.bag[k];$('#add').innerHTML=inb?ic('check')+t('In basket','في السلة'):ic('bag')+t('Add to basket','أضف إلى السلة');
 
  $('#how').innerHTML=d.st.map((s,j)=>`<li><b class="num">${j+1}</b><div>${water(s[0],S.people/d.b)}${s[2]?`<small>${mins(s[2])}</small>`:''}</div></li>`).join('')}
@@ -973,7 +974,7 @@ function bag(){const K=Object.keys(S.bag);
  const m=bagItems(),all=Object.keys(m);let till=0,use=0,done=0;const pay=i=>cost(i,packs(i,m[i]));for(const i of all){const c=pay(i);till+=c;use+=cost(i,m[i]);if(S.tick[i])done+=c}
  app.innerHTML=`<section class="view" id="bag"><div class="top"><h1>${t('Basket','السلة')}</h1><button class="q press" data-do="help" aria-label="${t('Help','مساعدة')}">${t('?','؟')}</button></div><p class="lead">${DISHES(K.length)}${t(', one list.',' في قائمة واحدة.')}</p><ul class="pl">${K.map(k=>`<li><button class="ph" style="background:${DISH[k].g}" data-go="dish-${k}" aria-label="${t('Open ','افتح ')}${DISH[k].n}"><img src="${IMG[k]}" alt=""></button><b>${DISH[k].n}</b><div class="step"><button data-bag="${k}" data-d="-1" aria-label="${t('Fewer servings','أشخاص أقل')}">${ic(S.bag[k]>1?'minus':'x')}</button><span class="num"><b>${S.bag[k]}</b></span><button data-bag="${k}" data-d="1" aria-label="${t('More servings','أشخاص أكثر')}">${ic('plus')}</button></div></li>`).join('')}</ul>
  <div class="till"><div class="big num">${DA(till)}</div><p>${t('At the till, buying whole packs. These meals use '+DA(use)+' of it and the rest stays in your kitchen.','ما تدفعه عند الشراء بعبوات كاملة. تستهلك هذه الوجبات منه '+DA(use)+'، والباقي يبقى في مطبخك.')}</p><div class="bar"><i style="width:${till?done/till*100:0}%"></i></div><p class="num">${done?t(DA(till-done)+' left to buy','بقي أن تشتري بقيمة '+DA(till-done)):t('Tick things off as you shop','أشّر على ما تشتريه')}</p><div class="act"><button class="solid press" data-do="copy">${t('Copy list','انسخ القائمة')}</button></div></div>
- ${AISLE.map((a,j)=>{const L=all.filter(i=>ING[i].a===j).sort((x,y)=>pay(y)-pay(x));return L.length?`<h2 class="sec">${a}</h2><ul>${L.map(i=>{const b=packs(i,m[i]);return`<li class="row${S.tick[i]?' got':''}" style="--c:${ING[i].c}"><button class="have" data-tick="${i}" aria-pressed="${!!S.tick[i]}"><span class="ball">${ic('check')}</span><span><b>${ING[i].n}</b><small>${buy(i,b)}${Math.abs(b-m[i])/b>.03?t(', you need ','، وتحتاج منه ')+amount(i,m[i]):''}</small></span></button><button class="pr num" data-price="${i}" aria-label="${t('Change the price of ','غيّر سعر ')}${ING[i].n}"><u>${isEst(i)?'~':''}${DA(pay(i))}</u></button></li>`}).join('')}</ul>`:''}).join('')}
+ ${AISLE.map((a,j)=>{const L=all.filter(i=>ING[i].a===j).sort((x,y)=>pay(y)-pay(x));return L.length?`<h2 class="sec">${a}</h2><ul>${L.map(i=>{const b=packs(i,m[i]);return`<li class="row${S.tick[i]?' got':''}" style="--c:${ING[i].c}"><button class="have" data-tick="${i}" aria-pressed="${!!S.tick[i]}"><span class="ball">${ic('check')}</span><span><b>${ING[i].n}</b><small>${buy(i,b)}${Math.abs(b-m[i])/b>.03?t(', you need ','، وتحتاج منه ')+amount(i,m[i]):''}</small></span></button><button class="pr num" data-price="${i}" aria-label="${t('Change the price of ','غيّر سعر ')}${ING[i].n}"><u>${isEst(i)?EST:''}${DA(pay(i))}</u></button></li>`}).join('')}</ul>`:''}).join('')}
  ${Object.values(S.have).some(Boolean)?`<p class="hint" style="margin-top:18px">${t('Left out because you have it: ','استُثني لأنه عندك: ')}${Object.keys(S.have).filter(i=>S.have[i]).map(i=>ING[i].n.split(',')[0].toLowerCase()).join(comma)}.</p>`:''}</section>`}
 const buy=(i,b)=>{const g=ING[i];if(g.u==='pc')return A?pcs(i,b):b+' '+(b>1?g.pl:g.sg);const u=units(g.u==='L');return b>=1000?+(b/1000).toFixed(2)+' '+u[1]:b+' '+u[0]};
 
@@ -982,7 +983,7 @@ const srcName=i=>i in own()?t('Your price','سعرك'):SRC[mkt(i).s].b;
 function move(i){const f=FEED[S.cc],a=f.prev?.[i],b=mkt(i).p;if(!a||i in own())return 0;const d=(b-a)/a*100;return Math.abs(d)>=1?Math.round(d):0}
 const mv=d=>d?`<span class="${d<0?'dn':'upp'}">${d<0?t('down','انخفض'):t('up','ارتفع')} ${Math.abs(d)}%</span>`:'';
 const per=g=>A?(g.u==='pc'?'لكل '+g.sg:g.u==='L'?'للتر':'للكيلو'):'per '+(g.u==='pc'?g.sg:g.u);
-function priceRows(){const q=norm(pq.trim()),out=AISLE.map((a,j)=>{const L=Object.keys(ING).filter(i=>ING[i].a===j&&(!q||norm(ING[i].n).includes(q)));return L.length?`<section><h2 class="sec">${a}</h2>${L.map(i=>{const g=ING[i],d=move(i);return`<button class="prow" data-price="${i}" style="--c:${g.c}"><span class="ball"></span><span><b>${g.n}</b><span class="src${i in own()?' chg':''}">${srcName(i)}${d?comma+mv(d):''}</span></span><strong class="num">${isEst(i)?'~':''}${unitP(price(i))} <small>${per(g)}</small></strong></button>`}).join('')}</section>`:''}).join('');$('#plist').innerHTML=out||`<div class="none"><h2>${t('No ingredient matches','لا مكوّن يطابق بحثك')}</h2><p>${t('Try a shorter word.','جرّب كلمة أقصر.')}</p></div>`}
+function priceRows(){const q=norm(pq.trim()),out=AISLE.map((a,j)=>{const L=Object.keys(ING).filter(i=>ING[i].a===j&&(!q||norm(ING[i].n).includes(q)));return L.length?`<section><h2 class="sec">${a}</h2>${L.map(i=>{const g=ING[i],d=move(i);return`<button class="prow" data-price="${i}" style="--c:${g.c}"><span class="ball"></span><span><b>${g.n}</b><span class="src${i in own()?' chg':''}">${srcName(i)}${d?comma+mv(d):''}</span></span><strong class="num">${isEst(i)?EST:''}${unitP(price(i))} <small>${per(g)}</small></strong></button>`}).join('')}</section>`:''}).join('');$('#plist').innerHTML=out||`<div class="none"><h2>${t('No ingredient matches','لا مكوّن يطابق بحثك')}</h2><p>${t('Try a shorter word.','جرّب كلمة أقصر.')}</p></div>`}
 function prices(){const f=FEED[S.cc],l=L0(),ch=Object.keys(own()).length,M=Object.keys(f.prev||{}).filter(i=>ING[i]).map(i=>[i,move(i)]).filter(x=>x[1]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,4);
  app.innerHTML=`<section class="view"><div class="top"><h1>${t('Prices','الأسعار')}</h1><button class="q press" data-do="help" aria-label="${t('Help','مساعدة')}">${t('?','؟')}</button></div><button class="land press" data-do="land"><span><b>${l.n}</b><small>${live?t('Updated','حُدّثت في'):t('Prices of','أسعار')} ${day(f.date,1)}. ${l.by}</small></span>${ic('down')}</button>${M.length?`<p class="hint" style="margin:18px 0 0">${t('Since','منذ')} ${day(f.prevDate)}</p><ul class="moves">${M.map(([i,d])=>`<li><i class="dot" style="--c:${ING[i].c}"></i>${ING[i].n} ${mv(d)}</li>`).join('')}</ul>`:''}<label class="search">${ic('find')}<input id="pfind" type="search" placeholder="${t('Find an ingredient','ابحث عن مكوّن')}" aria-label="${t('Search prices','ابحث في الأسعار')}" autocomplete="off"></label><p class="hint">${t('Tap any line to put in what you pay.','المس أي سطر لتكتب ما تدفعه.')}${S.cc==='dz'?'':t(' Staples are published averages. The rest, marked ~, is estimated from them.',' أسعار المواد الأساسية متوسطات منشورة، وما عليه ~ مقدَّر بناءً عليها.')}</p>${ch?`<button class="quiet press" data-do="reset" style="margin-top:6px">${t('Reset '+ch+' changed '+(ch>1?'prices':'price'),'استرجع أسعار السوق ('+ch+')')}</button>`:''}<div class="cols" id="plist"></div></section>`;
  $('#pfind').value=pq;$('#pfind').oninput=e=>{pq=e.target.value;priceRows()};priceRows()}
